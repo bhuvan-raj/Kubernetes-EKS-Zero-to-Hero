@@ -140,7 +140,7 @@ spec:
     app: my-app
 ```
 ### Statefulset.yml
-```
+```yaml
 apiVersion: apps/v1
 kind: StatefulSet
 metadata:
