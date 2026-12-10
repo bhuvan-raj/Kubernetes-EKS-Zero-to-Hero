@@ -139,6 +139,7 @@ spec:
   selector:
     app: my-app
 ```
+### Statefulset.yml
 ```
 apiVersion: apps/v1
 kind: StatefulSet
