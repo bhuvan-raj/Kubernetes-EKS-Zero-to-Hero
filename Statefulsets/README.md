@@ -138,7 +138,8 @@ spec:
   clusterIP: None # This makes it a Headless Service
   selector:
     app: my-app
----
+```
+```
 apiVersion: apps/v1
 kind: StatefulSet
 metadata:
